@@ -1,16 +1,64 @@
-# React + Vite
+# Student Record Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This folder contains the React.js frontend of the Student Record Management System.
 
-Currently, two official plugins are available:
+## Technologies
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React.js
+- Vite
+- JavaScript
+- CSS
+- Axios
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Student Dashboard
+- View Student Records
+- Add Student Form
+- Update Student Information
+- Delete Student Records
+- Search by Name or Roll Number
+- Form Validation
+- Backend API Integration
 
-## Expanding the Oxlint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+From the frontend directory, run:
+
+```bash
+npm install
+```
+
+## Start Development Server
+
+```bash
+npm run dev
+```
+
+Open the URL shown in your terminal, usually:
+
+`http://localhost:5173`
+
+## Backend Connection
+
+The frontend communicates with the Express.js backend through Axios.
+
+Backend API:
+
+`http://localhost:5000/api/students`
+
+Make sure the backend server and MongoDB are running before using the application.
+
+## Main Files
+
+- `src/App.jsx` – Main React application
+- `src/App.css` – Application styling
+- `src/index.css` – Global styling
+- `src/main.jsx` – React entry point
+- `index.html` – Main HTML file
+
+## Author
+
+**Hadia Javed**
+
+[GitHub Profile](https://github.com/hadia31)
